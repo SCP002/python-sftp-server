@@ -137,7 +137,7 @@ async def start_sftp_server(
         server_factory=functools.partial(
             SSHServer, connections=connections, allowed_username=allowed_username, allowed_password=allowed_password
         ),
-        sftp_factory=functools.partial(SFTPServer, chroot=root_dir.encode()),
+        sftp_factory=functools.partial(SFTPServer, chroot=root_dir),
         password_auth=True,
         public_key_auth=False,
     )
