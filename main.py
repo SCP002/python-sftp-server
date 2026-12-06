@@ -1,4 +1,4 @@
-#! /usr/bin/env uv run
+"""Example: run an SFTP server for uploads until Enter is pressed."""
 
 import asyncio
 
